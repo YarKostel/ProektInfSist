@@ -144,6 +144,8 @@ button { cursor: pointer; }
 .btn:active { background: #e4e4e4; }
 .btn:disabled { color: #888; cursor: default; background: #eee; }
 
+a.btn { text-decoration: none; display: inline-flex; align-items: center; }
+
 .btn.primary { border-color: #6d86a8; box-shadow: inset 0 0 0 1px #d6e4f5; }
 
 .searchrow {

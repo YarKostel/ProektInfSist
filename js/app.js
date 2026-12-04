@@ -568,7 +568,10 @@
     }
     if (action === "reconfig") { openReconfig(); return; }
     if (action === "rules") { openRules(); return; }
-    if (action === "history") { showHistory(); return; }
+    if (action === "history") {
+      location.href = "history.html?spec=" + encodeURIComponent(state.specId);
+      return;
+    }
     if (action === "catalog") { showCatalog(); return; }
     if (action === "about") {
       openModal(
